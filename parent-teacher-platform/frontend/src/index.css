@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #16327a;
+  --color-ink-deep: #0f2257;
+  --color-text: #222a3d;
+  --color-paper: #f7f9fd;
+  --color-rule: #d5e0f3;
+  --color-margin: #d6453d;
+  --color-mark: #ffd84d;
+  --color-pass: #1c7650;
+  --font-sans: "Figtree Variable", system-ui, sans-serif;
+  --font-display: "Bricolage Grotesque Variable", system-ui, sans-serif;
+}
+
+@layer base {
+  body { background: var(--color-paper); color: var(--color-text); font-family: var(--font-sans); }
+  h1, h2, h3 { font-family: var(--font-display); color: var(--color-ink-deep); letter-spacing: -0.015em; }
+  h1 { font-size: clamp(1.75rem, 3.5vw, 2.4rem); font-weight: 750; line-height: 1.1; }
+  h2 { font-size: 1.3rem; font-weight: 700; }
+  h3 { font-size: 1.05rem; font-weight: 650; }
+  :focus-visible { outline: 3px solid var(--color-mark); outline-offset: 2px; }
+  button { cursor: pointer; }
+  button:disabled { cursor: not-allowed; }
+}
+
+@layer components {
+  /* The exercise-book sheet: ruled lines and a red margin. */
+  .sheet {
+    position: relative; background-color: #fff; border: 1px solid var(--color-rule); border-radius: 4px;
+    background-image: repeating-linear-gradient(transparent 0 31px, var(--color-rule) 31px 32px);
+    padding: 32px 24px 32px 56px;
+  }
+  .sheet::before { content: ""; position: absolute; inset: 0 auto 0 38px; width: 2px; background: var(--color-margin); opacity: .65; }
+  .panel { background: #fff; border: 1px solid var(--color-rule); border-radius: 12px; padding: 1.25rem; }
+  .field { display: block; width: 100%; border: 1px solid #b9c7e4; border-radius: 8px; background: #fff; padding: .65rem .8rem; font-size: 1rem; }
+  .field:focus { border-color: var(--color-ink); outline: 3px solid var(--color-mark); outline-offset: 0; }
+}
+
+.leaflet-container { font-family: var(--font-sans); z-index: 0; }
+.pin { width: 22px; height: 22px; border-radius: 50% 50% 50% 0; background: var(--color-margin); border: 3px solid #fff; transform: rotate(-45deg); box-shadow: 0 1px 4px #0006; }
+dialog::backdrop { background: rgb(15 34 87 / .5); }

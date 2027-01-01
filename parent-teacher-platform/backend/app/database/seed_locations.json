@@ -1,0 +1,14 @@
+{
+  "_note": "Starter list only, not an official gazetteer. Review with someone who knows each sub-city; admins can add, rename and deactivate entries in Location Management.",
+  "Addis Ketema": ["Merkato", "Sebategna", "Autobus Tera", "Teklehaimanot", "American Gibi", "Gojam Berenda"],
+  "Akaky Kaliti": ["Akaki", "Kaliti", "Saris Abo", "Tulu Dimtu", "Gelan"],
+  "Arada": ["Piassa", "Arat Kilo", "Sidist Kilo", "Kebena", "Ferensay", "Shiro Meda Road"],
+  "Bole": ["Bole Medhanialem", "Bole Michael", "Rwanda", "Japan", "Gerji", "Gerji Mebrathail", "Bole Atlas", "Bole Bulbula", "22 Mazoria", "Wollo Sefer"],
+  "Gullele": ["Shiro Meda", "Entoto", "Addisu Gebeya", "Winget", "Sheger Menafesha"],
+  "Kirkos": ["Kazanchis", "Meskel Flower", "Gotera", "Lancha", "Beklo Bet", "Meskel Square"],
+  "Kolfe Keranio": ["Kolfe", "Keranio", "Ayer Tena", "Zenebework", "Bethel", "Asko"],
+  "Lemi Kura": ["Ayat", "Summit", "CMC", "Bole Arabsa", "Goro"],
+  "Lideta": ["Lideta", "Mexico", "Abinet", "Tor Hailoch", "Darmar"],
+  "Nifas Silk-Lafto": ["Sar Bet", "Mekanisa", "Lebu", "Jemo", "Lafto", "Saris"],
+  "Yeka": ["Megenagna", "Kotebe", "Shola", "Lamberet", "Hayahulet", "Gurd Shola"]
+}
